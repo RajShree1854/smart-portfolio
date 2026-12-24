@@ -406,4 +406,5 @@ export const STOCK_LIST: StockEntry[] = [
     { symbol: "AVAX-USD", name: "Avalanche USD" },
     { symbol: "DOT-USD", name: "Polkadot USD" },
     { symbol: "MATIC-USD", name: "Polygon USD" },
+    { symbol: "XNO-USD", name: "Nano USD" },
 ];
